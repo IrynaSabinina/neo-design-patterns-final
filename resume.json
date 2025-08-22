@@ -1,0 +1,65 @@
+{
+  "header": {
+    "name": "IRYNA SABININA",
+    "email": "pysarenkoiryna@gmail.com",
+    "phone": "(+48)576-741276",
+    "linkedin": "https://www.linkedin.com/in/iryna-sabinina-fullstack-js-developer-7620a5244/"
+  },
+  "summary": {
+    "title": "APPLICATION SUPPORT ENGINEER",
+    "description": "Client’s support, troubleshooting, code debugging",
+    "careerSummary": "Highly motivated quick learner and friendly team worker. Application support analyst with front-end development background and experience in supporting customers. Experienced in basic front-end and back-end development. Always trying to find best solutions to implementation problems or workaround specific to the customer's request."
+  },
+  "experience": [
+    {
+      "company": "EPAM System sp z o.o.",
+      "location": "Gdansk, Poland",
+      "position": "Application Support Analyst/Developer",
+      "period": "March 2023 - till now",
+      "description": "Part of a big team as a middle level support engineer. Responsible for all troubleshooting processes, including code debugging and customer support based on product documentation, open resources (StackOverflow, GitHub), personal experience, and team brainstorms.",
+      "projects": [
+        {
+          "name": "Documentation & Codelabs Improvement",
+          "description": "Responsible for creating and improving documentation, adding and updating related code examples, maintaining and upgrading Codelabs tutorials, and resolving conflicts caused by updated packages or functionality changes.",
+          "isRecent": true
+        },
+        {
+          "name": "Internal Debugging Tool",
+          "description": "Developed tools for internal code debugging, which streamlined troubleshooting workflows for the support team.",
+          "isRecent": false
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Certificate",
+      "specialization": "Full-Stack Developer",
+      "institution": "GOIT"
+    },
+    {
+      "degree": "Master",
+      "specialization": "Computer Science",
+      "institution": "Neoversity"
+    },
+    {
+      "degree": "Master",
+      "specialization": "Management Organization",
+      "institution": "Poltava State Agrarian University"
+    },
+    {
+      "degree": "Master",
+      "specialization": "Accounting",
+      "institution": "Poltava State Agrarian University"
+    }
+  ],
+  "skills": [
+    "Application support engineer",
+    "Troubleshooting",
+    "JavaScript, CSS, HTML, Node.js",
+    "React.js, Redux",
+    "Figma, Canva",
+    "Firebase",
+    "Good management skills"
+  ]
+}
